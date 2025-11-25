@@ -1,0 +1,19 @@
+{
+  "name": "sneakers for you",
+  "version": "1.0.0",
+  "description": "here are 6 sneakers that are recommended for 2025",
+  "main": "index.html",
+  "scripts": {
+    "start": "serve"
+  },
+  "keywords": [
+    "html",
+    "css",
+    "sneakers"
+  ],
+  "author": "Jamie Lin",
+  "license": "MIT",
+  "devDependencies": {
+    "serve": "11.2.0"
+  }
+}
